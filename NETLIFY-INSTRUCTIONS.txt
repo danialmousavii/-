@@ -1,0 +1,16 @@
+PARHAM FOBIZ — ORIGINAL DESIGN — NETLIFY GIT DEPLOY
+
+THIS IS THE ORIGINAL NEXT.JS APP, NOT A RECONSTRUCTED HTML LOOKALIKE.
+
+Do not upload this ZIP using Netlify Drop; Netlify Drop does not run its Next.js build.
+To deploy the original app design:
+1) Extract this ZIP and upload all contents to a NEW GitHub repository.
+2) Netlify > Add new project > Import an existing project > GitHub.
+3) Select the repository. Netlify should detect Next.js.
+4) Build command: npm run build. Netlify Next.js adapter handles framework output.
+5) Set Node version 22 and environment variable DATABASE_PATH=/tmp/parham-fobiz-demo.db for DEMO ONLY.
+6) Deploy and examine the deploy log.
+
+IMPORTANT: /tmp is ephemeral, so the existing SQLite-backed consultations, messages, courses, and portfolio edits will NOT persist reliably. Do not collect real leads or sensitive information this way. For reliable production deployment, move DB to external durable storage and configure authenticated admin credentials and secrets.
+
+Original design React components and CSS were left unchanged. This source package excludes .env.local, user database files, and build cache. Successful hosted build is NOT verified in this environment.
